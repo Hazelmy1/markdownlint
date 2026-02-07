@@ -106,7 +106,7 @@
     "terser-webpack-plugin": "5.3.11",
     "toml": "3.0.0",
     "typescript": "5.7.2",
-    "webpack": "5.97.1",
+    "webpack": "5.104.1",
     "webpack-cli": "5.1.4"
   },
   "keywords": [
